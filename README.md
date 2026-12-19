@@ -1,1 +1,0 @@
-# RAG-based-AI-teaching-assistant
